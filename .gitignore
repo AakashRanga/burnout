@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+*.log
+.env
+.env.local
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/.env
+.DS_Store

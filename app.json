@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "CalmICU",
+    "slug": "calmicu-wellness",
+    "version": "2.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F4F8F7",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "org.calmicu.study"
+    },
+    "android": {
+      "package": "org.calmicu.study",
+      "adaptiveIcon": {
+        "backgroundColor": "#2A7B76"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
