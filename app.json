@@ -22,6 +22,14 @@
     "web": {
       "bundler": "metro",
       "output": "single"
+    },
+    "plugins": [
+      "expo-build-properties"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "fd570fb7-3ddd-4ce9-acda-636e57882866"
+      }
     }
   }
 }
